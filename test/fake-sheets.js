@@ -13,6 +13,7 @@ export function fakeGas({ onConfirm = () => {}, fetchAll } = {}) {
       clear: () => (cells.length = 0),
       getLastRow: () => cells.length,
       setFrozenRows() {},
+      setColumnWidth() {},
       deleteRow: (row) => cells.splice(row - 1, 1),
       copyTo: () => sheets[sheets.push(makeSheet(`${name} のコピー`, cells.map((row) => [...row]))) - 1],
       getDataRange: () => sheet.getRange(1, 1, Math.max(1, cells.length), width()),

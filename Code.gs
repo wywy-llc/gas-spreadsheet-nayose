@@ -29,9 +29,12 @@ const MERGED = "まとめた";
 
 const CANDIDATE_HEADER = [
   "承認", "判定", "理由", "一致した項目",
-  "残すID", "残す会社名", "残す住所", "残す電話番号",
-  "消すID", "消す会社名", "消す住所", "消す電話番号", "結果",
+  "残す会社名", "消す会社名", "残す住所", "消す住所",
+  "残す電話番号", "消す電話番号", "残すID", "消すID", "結果",
 ];
+
+/** 候補のシートの列の幅 (px)。CANDIDATE_HEADER の順に並べる。 */
+const CANDIDATE_WIDTHS = [50, 100, 260, 160, 190, 190, 260, 260, 130, 130, 70, 70, 200];
 
 const LOG_HEADER = ["日時", "残したID", "消したID", "消した会社名", "空欄を補った列", "残さなかった値"];
 
@@ -72,11 +75,12 @@ function findCandidates() {
     sheet.clear();
     const rows = pairs.map(({ a, b, reasons }) => [
       "", ...presetVerdict_(a, b), reasons.join("・"),
-      a.id, a.name, a.address, a.phone,
-      b.id, b.name, b.address, b.phone, "",
+      a.name, b.name, a.address, b.address,
+      a.phone, b.phone, a.id, b.id, "",
     ]);
     writeRows_(sheet, 1, [CANDIDATE_HEADER, ...rows]);
     sheet.setFrozenRows(1);
+    CANDIDATE_WIDTHS.forEach((width, i) => sheet.setColumnWidth(i + 1, width));
     if (rows.length) sheet.getRange(2, 1, rows.length, 1).setNumberFormat("General").insertCheckboxes();
     ss.setActiveSheet(sheet);
 
@@ -416,8 +420,8 @@ function readCandidates_(sheet) {
     row: i + 2,
     approved: v[0] === "TRUE",
     verdict: v[1],
-    a: { id: v[4], name: v[5], address: v[6], phone: v[7] },
-    b: { id: v[8], name: v[9], address: v[10], phone: v[11] },
+    a: { name: v[4], address: v[6], phone: v[8], id: v[10] },
+    b: { name: v[5], address: v[7], phone: v[9], id: v[11] },
     result: v[12],
   }));
 }

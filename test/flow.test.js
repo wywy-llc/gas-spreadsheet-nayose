@@ -31,7 +31,7 @@ test("候補を探し、判定し、承認した組だけをまとめる", () =>
   code.findCandidates();
   code.judgeCandidates();
   const found = cells("名寄せ候補").slice(1);
-  expect(found.map((row) => [row[4], row[8], row[1]])).toEqual([
+  expect(found.map((row) => [row[10], row[11], row[1]])).toEqual([
     ["001", "003", "同じ"],
     ["001", "004", "判断できない"],
     ["003", "004", "判断できない"],
