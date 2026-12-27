@@ -34,7 +34,7 @@ const CANDIDATE_HEADER = [
 ];
 
 /** 候補のシートの列の幅 (px)。CANDIDATE_HEADER の順に並べる。 */
-const CANDIDATE_WIDTHS = [50, 100, 260, 160, 190, 190, 260, 260, 130, 130, 70, 70, 200];
+const CANDIDATE_WIDTHS = [50, 100, 460, 160, 190, 190, 260, 260, 130, 130, 70, 70, 200];
 
 const LOG_HEADER = ["日時", "残したID", "消したID", "消した会社名", "空欄を補った列", "残さなかった値"];
 
