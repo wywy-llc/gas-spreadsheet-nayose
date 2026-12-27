@@ -24,6 +24,9 @@ const API_KEY_PROPERTY = "FIXSTARS_API_KEY";
 
 const VERDICTS = ["同じ", "別", "判断できない"];
 
+/** まとめ終えた組の「結果」に書く文字。 */
+const MERGED = "まとめた";
+
 const CANDIDATE_HEADER = [
   "承認", "判定", "理由", "一致した項目",
   "残すID", "残す会社名", "残す住所", "残す電話番号",
@@ -91,7 +94,7 @@ function judgeCandidates() {
     if (!apiKey) throw new Error(`スクリプト プロパティに ${API_KEY_PROPERTY} を入れてください。`);
     const sheet = getSheet_(CONFIG.candidateSheet);
     const started = Date.now();
-    const waiting = readCandidates_(sheet).filter((c) => !VERDICTS.includes(c.verdict) && !c.result);
+    const waiting = readCandidates_(sheet).filter((c) => !VERDICTS.includes(c.verdict) && c.result !== MERGED);
     const batches = chunk_(waiting, CONFIG.pairsPerRequest);
     let done = 0;
     let error = "";
@@ -131,13 +134,16 @@ function mergeApproved() {
   withLock_(() => {
     const source = readSource_();
     const sheet = getSheet_(CONFIG.candidateSheet);
-    const candidates = readCandidates_(sheet).filter((c) => !c.result);
+    const candidates = readCandidates_(sheet).filter((c) => c.result !== MERGED);
     const { groups, rejected } = planMerge_(source.records, candidates);
     rejected.forEach(({ row, message }) => sheet.getRange(row, 13).setValue(message));
     const removeCount = groups.reduce((sum, group) => sum + group.removed.length, 0);
     const note = rejected.length ? `\n${rejected.length} 組は飛ばしました。「結果」の列に理由があります。` : "";
     if (!removeCount) return alert_(`まとめる組がありません。${note}`);
-    if (!confirm_(`${removeCount} 行をほかの行にまとめて消します。先に控えのシートを作ります。${note}`)) return;
+    const mergedRows = new Set(groups.flatMap((group) => group.rows));
+    const different = candidates.filter((c) => mergedRows.has(c.row) && c.verdict === "別").length;
+    const warning = different ? `\n注意: AI が「別」とした組を ${different} 組含みます。` : "";
+    if (!confirm_(`${removeCount} 行をほかの行にまとめて消します。先に控えのシートを作ります。${warning}${note}`)) return;
     // 確認の画面を開いている間に行が増減すると、違う行を消してしまう
     if (JSON.stringify(readSource_().records) !== JSON.stringify(source.records)) {
       return alert_("確認している間に取引先シートが変わったので、止めました。もう一度選んでください。");
@@ -174,7 +180,7 @@ function mergeApproved() {
     // 上から消すと行の番号がずれるので、下から消す
     const removed = groups.flatMap((group) => group.removed);
     removed.sort((x, y) => y.row - x.row).forEach(({ row }) => source.sheet.deleteRow(row));
-    groups.flatMap((group) => group.rows).forEach((row) => sheet.getRange(row, 13).setValue("まとめた"));
+    groups.flatMap((group) => group.rows).forEach((row) => sheet.getRange(row, 13).setValue(MERGED));
     ss.setActiveSheet(source.sheet);
     alert_(`${removeCount} 行をまとめました。消した行は「${CONFIG.logSheet}」に残しました。`);
   });
@@ -319,7 +325,10 @@ function parseResponse_(status, body, count) {
   });
 }
 
-/** 承認した組を、残す行と消す行に分ける。確認した後に変わった行と、「別」の判定を含むまとまりは飛ばす。 */
+/**
+ * 承認した組を、残す行と消す行に分ける。AI が「別」とした組も、人が承認していればまとめる。
+ * 確認した後に変わった行と、承認していない「別」の組がつながりに入るまとまりは飛ばす。
+ */
 function planMerge_(records, candidates) {
   const byId = new Map(records.map((record) => [record.id, record]));
   const same = (x) => {

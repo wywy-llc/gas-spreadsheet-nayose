@@ -79,3 +79,28 @@ test("一部の要求が失敗しても、ほかの判定を書き、失敗し�
   code.judgeCandidates();
   expect(blank()).toBe(0);
 });
+
+test("飛ばした組は、取引先シートを元に戻せば、もう一度まとめられる", () => {
+  const { code, cells } = start();
+  code.findCandidates();
+  cells("名寄せ候補")[1][0] = true;
+  cells("取引先")[3][1] = "書き換えた社名";
+  code.mergeApproved();
+  expect(cells("名寄せ候補")[1][12]).toContain("飛ばした");
+  expect(cells("取引先")).toHaveLength(5);
+  cells("取引先")[3][1] = "(株)トキノハ物産";
+  code.mergeApproved();
+  expect(cells("名寄せ候補")[1][12]).toBe("まとめた");
+  expect(cells("取引先")).toHaveLength(4);
+});
+
+test("人が承認すれば「別」の組もまとめ、その前に件数を知らせる", () => {
+  const messages = [];
+  const { code, cells } = start({ fetchAll: answer("別"), onConfirm: (_, message) => messages.push(message) });
+  code.findCandidates();
+  code.judgeCandidates();
+  cells("名寄せ候補")[1][0] = true;
+  code.mergeApproved();
+  expect(messages.at(-1)).toContain("「別」とした組を 1 組含みます");
+  expect(cells("取引先")).toHaveLength(4);
+});

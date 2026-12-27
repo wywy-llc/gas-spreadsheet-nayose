@@ -49,7 +49,7 @@ export function fakeGas({ onConfirm = () => {}, fetchAll } = {}) {
     Button: { OK: "OK" },
     alert(message, buttons) {
       if (!buttons) return alerts.push(message);
-      onConfirm(ss);
+      onConfirm(ss, message);
       return "OK";
     },
   };
