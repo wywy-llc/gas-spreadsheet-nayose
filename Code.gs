@@ -138,6 +138,10 @@ function mergeApproved() {
     const note = rejected.length ? `\n${rejected.length} 組は飛ばしました。「結果」の列に理由があります。` : "";
     if (!removeCount) return alert_(`まとめる組がありません。${note}`);
     if (!confirm_(`${removeCount} 行をほかの行にまとめて消します。先に控えのシートを作ります。${note}`)) return;
+    // 確認の画面を開いている間に行が増減すると、違う行を消してしまう
+    if (JSON.stringify(readSource_().records) !== JSON.stringify(source.records)) {
+      return alert_("確認している間に取引先シートが変わったので、止めました。もう一度選んでください。");
+    }
 
     const ss = SpreadsheetApp.getActive();
     const now = Utilities.formatDate(new Date(), "Asia/Tokyo", "yyyyMMdd_HHmmss");
