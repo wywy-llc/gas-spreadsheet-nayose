@@ -1,0 +1,2305 @@
+{
+  "measuredAt": "2026-12-27T14:15:53.159Z",
+  "rows": 57,
+  "candidates": 79,
+  "sentToAi": 73,
+  "truth": {
+    "同じ": 31,
+    "別": 34,
+    "判断できない": 8
+  },
+  "pairsPerRequest": 10,
+  "parallelRequests": 4,
+  "price": {
+    "input": 11.25,
+    "output": 37.5,
+    "cached": 2.25
+  },
+  "results": [
+    {
+      "model": "GLM-5.3-Flash-NVFP4",
+      "run": 1,
+      "pairs": 73,
+      "correct": 61,
+      "falseMerge": 0,
+      "missed": 0,
+      "unsureOnSame": 5,
+      "unsureOnOther": 6,
+      "otherOnUnsure": 1,
+      "failed": 0,
+      "yen": 0.21078750000000002,
+      "seconds": 4.736460875,
+      "slowestRequestSeconds": 2.4462462499999997,
+      "inputTokens": 9510,
+      "outputTokens": 2768,
+      "verdicts": [
+        {
+          "pair": "A01:A02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所と電話番号が表記ゆれで一致"
+        },
+        {
+          "pair": "A01:A03",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "住所の建物・階数の違いで同一拠点か不明"
+        },
+        {
+          "pair": "A01:A06",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人名が異なる(販売株式会社)"
+        },
+        {
+          "pair": "A02:A03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "同一法人・住所も一致(建物表記のみ差)"
+        },
+        {
+          "pair": "A02:A06",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人名が異なる(販売株式会社)"
+        },
+        {
+          "pair": "A03:A06",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人名が異なる(㈱と販売株式会社)"
+        },
+        {
+          "pair": "A04:A05",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "東京営業所の表記ゆれで住所・電話一致"
+        },
+        {
+          "pair": "B01:B02",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "法人種別(有限)の違いで別法人の可能性"
+        },
+        {
+          "pair": "B01:B03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所空欄だが電話番号が一致"
+        },
+        {
+          "pair": "B01:B05",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "住所も電話番号も全く異なる"
+        },
+        {
+          "pair": "B02:B03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "電話番号が一致、住所空欄"
+        },
+        {
+          "pair": "B02:B05",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人種別と電話番号・住所が不一致"
+        },
+        {
+          "pair": "B03:B05",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "電話番号・住所が不一致"
+        },
+        {
+          "pair": "C01:C02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "旧字体と住所表記ゆれ、電話一致"
+        },
+        {
+          "pair": "C01:C03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所一致、電話空欄、略称"
+        },
+        {
+          "pair": "C01:C04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "ホールディングスは別法人"
+        },
+        {
+          "pair": "C02:C03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所一致、電話空欄、略称"
+        },
+        {
+          "pair": "C02:C04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "ホールディングスは別法人"
+        },
+        {
+          "pair": "C03:C04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "持株会社は同名でも別法人"
+        },
+        {
+          "pair": "D01:D02",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "住所にB棟の差異あり"
+        },
+        {
+          "pair": "D01:D03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "法人種類の表記違いで同住所・電話、同一拠点"
+        },
+        {
+          "pair": "D01:D04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "合同会社と株式会社で法人が違い拠点も異なる"
+        },
+        {
+          "pair": "D02:D03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "同法人の略称・英字表記、同住所・電話"
+        },
+        {
+          "pair": "D02:D04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "(同)は合同会社で株式会社とは別法人・別拠点"
+        },
+        {
+          "pair": "E01:E02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "計側は計測の誤字、住所・電話一致"
+        },
+        {
+          "pair": "E01:E03",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "社名同じで電話一致、住所のみ違い移転か別拠点か不明"
+        },
+        {
+          "pair": "E01:E04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "電話・住所同じだが社名が別語で同一性不明"
+        },
+        {
+          "pair": "E02:E03",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "住所違いで社名も誤字含み別語、同一性不明"
+        },
+        {
+          "pair": "E02:E04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "電話・住所同じだが社名が別語で同一性不明"
+        },
+        {
+          "pair": "E03:E04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "電話同じでも住所・社名が別語で同一性不明"
+        },
+        {
+          "pair": "F01:F02",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "会社名・電話番号とも別"
+        },
+        {
+          "pair": "F01:F03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人の種類と名前が別"
+        },
+        {
+          "pair": "F01:F04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "社名表記ゆれ、住所・電話一致"
+        },
+        {
+          "pair": "F02:F03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "会社名・電話番号とも別"
+        },
+        {
+          "pair": "F02:F04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "会社名・電話番号とも別"
+        },
+        {
+          "pair": "F03:F04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "会社名・電話番号とも別"
+        },
+        {
+          "pair": "G01:G02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "旧社名の記載、住所・電話一致"
+        },
+        {
+          "pair": "G01:G03",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "社名違い、同一連絡先で判断不能"
+        },
+        {
+          "pair": "G01:G04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "(株)は略称、住所・電話一致"
+        },
+        {
+          "pair": "G02:G03",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "社名違い、同一連絡先で判断不能"
+        },
+        {
+          "pair": "G02:G04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "電話・住所一致、略称と考え同一"
+        },
+        {
+          "pair": "G03:G04",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "電話・住所同じだが社名が別語で判断不可"
+        },
+        {
+          "pair": "H01:H02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "法人種別の差のみで同一拠点と判断"
+        },
+        {
+          "pair": "H01:H03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "第二倉庫は別拠点の支店"
+        },
+        {
+          "pair": "H01:H04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "表記ゆれのみで同一拠点"
+        },
+        {
+          "pair": "H02:H03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "拠点と社名が異なる別法人"
+        },
+        {
+          "pair": "H02:H04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所・電話一致、略称と同一判断"
+        },
+        {
+          "pair": "H03:H04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "第二倉庫は住所違いの別拠点"
+        },
+        {
+          "pair": "J01:J02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "園名・住所・電話一致で同一"
+        },
+        {
+          "pair": "J01:J03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "園名違い、電話番号も不一致"
+        },
+        {
+          "pair": "J02:J03",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "名違い・電話違い・同住所。幼稚園と保育園の別法人の可能性があり判断不能"
+        },
+        {
+          "pair": "K01:K02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "表記ゆれ同士で住所・電話一致"
+        },
+        {
+          "pair": "K01:K03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "同法人で住所・電話が異なり別拠点"
+        },
+        {
+          "pair": "K01:K04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "名は略称だが住所・電話が共通で別拠点"
+        },
+        {
+          "pair": "K02:K03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "表記ゆれ同士だが住所・電話違いで別拠点"
+        },
+        {
+          "pair": "K02:K04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "略称だが住所・電話違いで別拠点"
+        },
+        {
+          "pair": "K03:K04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "略称表記で住所・電話一致"
+        },
+        {
+          "pair": "L01:L02",
+          "truth": "判断できない",
+          "verdict": "別",
+          "reason": "電話同じだが社名も住所も別で別法人"
+        },
+        {
+          "pair": "M01:M02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "表記ゆれ同士で住所・電話一致"
+        },
+        {
+          "pair": "M01:M03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "同法人表記で住所一致、電話のみ違う"
+        },
+        {
+          "pair": "M01:M04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "有限と株式会社で法人の種類が違う"
+        },
+        {
+          "pair": "M02:M03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所・社名一致し法人種類も同じ有限会社"
+        },
+        {
+          "pair": "M02:M04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "社名が別語で法人格不明、変更か別社か不明"
+        },
+        {
+          "pair": "M03:M04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "有限会社と株式会社で法人の種類が違う"
+        },
+        {
+          "pair": "N01:N02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "社名・住所・電話がすべて一致する表記ゆれ"
+        },
+        {
+          "pair": "N01:N03",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "連絡先同じだが社名が別言葉で同一性不明"
+        },
+        {
+          "pair": "N01:N04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "ソフトとネットワークスは別法人名"
+        },
+        {
+          "pair": "N02:N03",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "連絡先同じだが社名が別言葉で同一性不明"
+        },
+        {
+          "pair": "N02:N04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "ソフトとネットワークスは別法人名"
+        },
+        {
+          "pair": "N03:N04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "連絡先同じだが社名が別言葉で同一性不明"
+        },
+        {
+          "pair": "P01:P03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "略称と電話番号の桁落ちで同一拠点と判断"
+        },
+        {
+          "pair": "P01:P04",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "アオバトとアカバトは誤字か別社名か不明"
+        },
+        {
+          "pair": "P03:P04",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "アオバトとアカバトの相違が誤字か別社か不明"
+        }
+      ]
+    },
+    {
+      "model": "GLM-5.3-Flash-NVFP4",
+      "run": 2,
+      "pairs": 73,
+      "correct": 55,
+      "falseMerge": 0,
+      "missed": 0,
+      "unsureOnSame": 4,
+      "unsureOnOther": 14,
+      "otherOnUnsure": 0,
+      "failed": 0,
+      "yen": 0.146187,
+      "seconds": 5.804196916,
+      "slowestRequestSeconds": 3.439417875,
+      "inputTokens": 9510,
+      "outputTokens": 3165,
+      "verdicts": [
+        {
+          "pair": "A01:A02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "会社名の略称と住所・電話が一致するため"
+        },
+        {
+          "pair": "A01:A03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "名粽・住所・電話とも同一拠点を示すため"
+        },
+        {
+          "pair": "A01:A06",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "別法人名(販売)で社名変更か不明のため"
+        },
+        {
+          "pair": "A02:A03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "表記ゆれのみで住所電話も一致するため"
+        },
+        {
+          "pair": "A02:A06",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "別法人名(販売)で社名変更か不明のため"
+        },
+        {
+          "pair": "A03:A06",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "別法人名(販売)で社名変更か不明のため"
+        },
+        {
+          "pair": "A04:A05",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "同一支店の表記ゆれで住所電話一致"
+        },
+        {
+          "pair": "B01:B02",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "法人種別の欠落があり別法人の可能性"
+        },
+        {
+          "pair": "B01:B03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "略称で住所空欄も電話一致するため"
+        },
+        {
+          "pair": "B01:B05",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "住所・電話とも全く別拠点のため"
+        },
+        {
+          "pair": "B02:B03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "電話一致、住所空欄のみで矛盾なし"
+        },
+        {
+          "pair": "B02:B05",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "電話と住所が両方とも違うため移転か不明"
+        },
+        {
+          "pair": "B03:B05",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "電話と住所が両方異なり判断不能"
+        },
+        {
+          "pair": "C01:C02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "電話・住所一致、社名は表記ゆれ"
+        },
+        {
+          "pair": "C01:C03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所一致、電話空欄で矛盾なし"
+        },
+        {
+          "pair": "C01:C04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "ホールディングスは別法人のため"
+        },
+        {
+          "pair": "C02:C03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所一致、社名略称のみの違い"
+        },
+        {
+          "pair": "C02:C04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "ホールディングス社は別法人"
+        },
+        {
+          "pair": "C03:C04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "ホールディングス社は別法人"
+        },
+        {
+          "pair": "D01:D02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "電話・住所が同一で表記ゆれのみ"
+        },
+        {
+          "pair": "D01:D03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "社名の英語表記ゆれ、住所・電話一致"
+        },
+        {
+          "pair": "D01:D04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "合同会社と株式会社、住所も別"
+        },
+        {
+          "pair": "D02:D03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "略称・国際表記のゆれ、住所電話一致"
+        },
+        {
+          "pair": "D02:D04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人種別が違い住所も別"
+        },
+        {
+          "pair": "E01:E02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "計測と計側は誤字、住所電話一致"
+        },
+        {
+          "pair": "E01:E03",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "社名・電話同一だが住所が異なる"
+        },
+        {
+          "pair": "E01:E04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "連絡先同一だが社名が別の語"
+        },
+        {
+          "pair": "E02:E03",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "社名一致(誤字)だが住所が異なる"
+        },
+        {
+          "pair": "E02:E04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "連絡先同一だが社名が別の語"
+        },
+        {
+          "pair": "E03:E04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "連絡先同一だが社名が別の語"
+        },
+        {
+          "pair": "F01:F02",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "社名・電話番号・階数が全て異なる"
+        },
+        {
+          "pair": "F01:F03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人名と電話番号が異なる"
+        },
+        {
+          "pair": "F01:F04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "社名・住所・電話番号とも一致(略称)"
+        },
+        {
+          "pair": "F02:F03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人名と電話番号が異なる"
+        },
+        {
+          "pair": "F02:F04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "社名・電話番号が異なる"
+        },
+        {
+          "pair": "F03:F04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人名と電話番号が異なる"
+        },
+        {
+          "pair": "G01:G02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "旧社名の表記ゆれで同一と判断"
+        },
+        {
+          "pair": "G01:G03",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "同一住所・電話だが社名が別法人名"
+        },
+        {
+          "pair": "G01:G04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "社名・住所・電話番号とも一致"
+        },
+        {
+          "pair": "G02:G03",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "同一連絡先だが社名が別の言葉"
+        },
+        {
+          "pair": "G02:G04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "略称と住所表記ゆれ、電話一致で同一拠点"
+        },
+        {
+          "pair": "G03:G04",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "電話・住所一致だが社名が全く別の語"
+        },
+        {
+          "pair": "H01:H02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "略称・同一住所・電話で同一拠点"
+        },
+        {
+          "pair": "H01:H03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "第二倉庫は別拠点(住所不同)"
+        },
+        {
+          "pair": "H01:H04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "同一社名・住所表記ゆれ・電話一致"
+        },
+        {
+          "pair": "H02:H03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "第二倉庫は住所不同の別拠点"
+        },
+        {
+          "pair": "H02:H04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "略称と正式名、同一住所・電話"
+        },
+        {
+          "pair": "H03:H04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "第二倉庫と本社、住所が違う別拠点"
+        },
+        {
+          "pair": "J01:J02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "幼稚園は学校法人の一部、同一住所電話"
+        },
+        {
+          "pair": "J01:J03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "幼稚園と保育園は別施設、電話も不同"
+        },
+        {
+          "pair": "J02:J03",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "幼稚園と保育園で名違い、電話も別で判断不能"
+        },
+        {
+          "pair": "K01:K02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "表記ゆれのみで住所・電話一致"
+        },
+        {
+          "pair": "K01:K03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "同一法人で住所・電話が別拠点"
+        },
+        {
+          "pair": "K01:K04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "bは略称とみなせず拠点も別のため別"
+        },
+        {
+          "pair": "K02:K03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "同一法人の住所・電話が別拠点"
+        },
+        {
+          "pair": "K02:K04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "bは略称の可能性が残り判断不能"
+        },
+        {
+          "pair": "K03:K04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所・電話一致、社名は略称とみなせる"
+        },
+        {
+          "pair": "L01:L02",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "社名が全く別の語で同一性を判断不能"
+        },
+        {
+          "pair": "M01:M02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "表記ゆれのみで住所・電話一致"
+        },
+        {
+          "pair": "M01:M03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所一致、電話は誤記の可能性があり同一"
+        },
+        {
+          "pair": "M01:M04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "有限と株式会社で法人種が違い別法人"
+        },
+        {
+          "pair": "M02:M03",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "電話末尾違いと社名の差で同一か不明"
+        },
+        {
+          "pair": "M02:M04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "連絡先同じだが直売所と社名の別語"
+        },
+        {
+          "pair": "M03:M04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "有限と株式会社で法人種が違い別法人"
+        },
+        {
+          "pair": "N01:N02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "社名略称と住所表記ゆれで同一拠点"
+        },
+        {
+          "pair": "N01:N03",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "連絡先同じだが社名表記が別の言葉"
+        },
+        {
+          "pair": "N01:N04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "連絡先同じだが社名が別の言葉"
+        },
+        {
+          "pair": "N02:N03",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "連絡先同じだが社名表記が別の言葉"
+        },
+        {
+          "pair": "N02:N04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "連絡先同じだが社名が別の言葉"
+        },
+        {
+          "pair": "N03:N04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "連絡先同じだが社名が別の言葉"
+        },
+        {
+          "pair": "P01:P03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所一致、電話は先頭9欠けの表記ゆれ"
+        },
+        {
+          "pair": "P01:P04",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "アオバトとアカバトは別社名の可能性"
+        },
+        {
+          "pair": "P03:P04",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "アオバトとアカバトは別社名の可能性"
+        }
+      ]
+    },
+    {
+      "model": "GLM-5.3-Flash-NVFP4",
+      "run": 3,
+      "pairs": 73,
+      "correct": 58,
+      "falseMerge": 0,
+      "missed": 0,
+      "unsureOnSame": 6,
+      "unsureOnOther": 8,
+      "otherOnUnsure": 1,
+      "failed": 0,
+      "yen": 0.126912,
+      "seconds": 4.639209042,
+      "slowestRequestSeconds": 2.5973472920000003,
+      "inputTokens": 9510,
+      "outputTokens": 2651,
+      "verdicts": [
+        {
+          "pair": "A01:A02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "表記ゆれのみで住所・電話一致"
+        },
+        {
+          "pair": "A01:A03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "階数の相違のみで同一拠点と判断"
+        },
+        {
+          "pair": "A01:A06",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "連絡先同じだが社名が別言葉"
+        },
+        {
+          "pair": "A02:A03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "表記ゆれのみで同一拠点と判断"
+        },
+        {
+          "pair": "A02:A06",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "連絡先同じだが社名が別言葉"
+        },
+        {
+          "pair": "A03:A06",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "連絡先同じだが社名が別言葉"
+        },
+        {
+          "pair": "A04:A05",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "営業所名の表記ゆれで同一拠点"
+        },
+        {
+          "pair": "B01:B02",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "社名に法人種類の記載がなく別表記"
+        },
+        {
+          "pair": "B01:B03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所空欄も社名・電話一致"
+        },
+        {
+          "pair": "B01:B05",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "住所・電話とも別拠点の内容"
+        },
+        {
+          "pair": "B02:B03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "電話一致、住所空欄でも同一と判断"
+        },
+        {
+          "pair": "B02:B05",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "電話番号も住所も違う別拠点"
+        },
+        {
+          "pair": "B03:B05",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "電話番号と住所が不一致"
+        },
+        {
+          "pair": "C01:C02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "表記ゆれ・住所同一と判断"
+        },
+        {
+          "pair": "C01:C03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所一致、電話空欄でも同一"
+        },
+        {
+          "pair": "C01:C04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "ホールディングスは別法人"
+        },
+        {
+          "pair": "C02:C03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所一致、電話空欄も同一"
+        },
+        {
+          "pair": "C02:C04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "ホールディングスは別法人"
+        },
+        {
+          "pair": "C03:C04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "ホールディングスは別法人"
+        },
+        {
+          "pair": "D01:D02",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "住所にB棟の差異あり判断困難"
+        },
+        {
+          "pair": "D01:D03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "法人種類・住所・電話が一致する英字表記"
+        },
+        {
+          "pair": "D01:D04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "合同会社と株式会社で法人が異なる"
+        },
+        {
+          "pair": "D02:D03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "(同)は同一法人の略、住所電話一致"
+        },
+        {
+          "pair": "D02:D04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "LLCと株式会社で法人が異なる"
+        },
+        {
+          "pair": "E01:E02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "計側は計測の誤記、住所電話一致"
+        },
+        {
+          "pair": "E01:E03",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "社名略称一致も住所のみ相違"
+        },
+        {
+          "pair": "E01:E04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "社名にサービスの有無、同一連絡先"
+        },
+        {
+          "pair": "E02:E03",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "誤字許容でも住所相違し判断不能"
+        },
+        {
+          "pair": "E02:E04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "社名にサービスの有無、同一連絡先"
+        },
+        {
+          "pair": "E03:E04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "社名と住所が異なるも連絡先同一"
+        },
+        {
+          "pair": "F01:F02",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "会社名・電話番号が異なる"
+        },
+        {
+          "pair": "F01:F03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人名と電話番号が異なる"
+        },
+        {
+          "pair": "F01:F04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "会社名の略称・住所・電話番号が一致"
+        },
+        {
+          "pair": "F02:F03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人名と電話番号が異なる"
+        },
+        {
+          "pair": "F02:F04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人名が異なり電話番号も別"
+        },
+        {
+          "pair": "F03:F04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人名が異なり電話番号も別"
+        },
+        {
+          "pair": "G01:G02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "旧社名の表記ゆれで住所・電話一致"
+        },
+        {
+          "pair": "G01:G03",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "社名が別で電話番号のみ同じ"
+        },
+        {
+          "pair": "G01:G04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "略称・住所・電話番号が一致"
+        },
+        {
+          "pair": "G02:G03",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "社名が別で電話番号のみ同じ"
+        },
+        {
+          "pair": "G02:G04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "電話・住所一致、略称と判断"
+        },
+        {
+          "pair": "G03:G04",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "電話・住所同じだが社名の別語であり社名変更か不明"
+        },
+        {
+          "pair": "H01:H02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "電話・住所一致、略称と判断"
+        },
+        {
+          "pair": "H01:H03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "住所違い、第二倉庫は別拠点"
+        },
+        {
+          "pair": "H01:H04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "電話・住所一致、表記ゆれのみ"
+        },
+        {
+          "pair": "H02:H03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人名・住所とも異なる"
+        },
+        {
+          "pair": "H02:H04",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "電話・住所一致、「見本」は社名の一部か不明"
+        },
+        {
+          "pair": "H03:H04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "住所が第二倉庫と本店で異なる"
+        },
+        {
+          "pair": "J01:J02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "電話・住所一致、法人名の省略と判断"
+        },
+        {
+          "pair": "J01:J03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "施設名が違い電話番号も異なる"
+        },
+        {
+          "pair": "J02:J03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "幼稚園と保育園、電話も違い別施設のため"
+        },
+        {
+          "pair": "K01:K02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "株式会社の位置違いのみで同一拠点"
+        },
+        {
+          "pair": "K01:K03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "住所・電話番号が共に違い別拠点のため"
+        },
+        {
+          "pair": "K01:K04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "電話番号・住所が違い別拠点のため"
+        },
+        {
+          "pair": "K02:K03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "住所・電話番号が共に違い別拠点のため"
+        },
+        {
+          "pair": "K02:K04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "電話番号・住所が違い別拠点のため"
+        },
+        {
+          "pair": "K03:K04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所・電話一致、社名は略称と判断"
+        },
+        {
+          "pair": "L01:L02",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "電話同じだが社名が全く別のため"
+        },
+        {
+          "pair": "M01:M02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "表記ゆれで住所・電話が一致するため"
+        },
+        {
+          "pair": "M01:M03",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "電話番号のみ違い、誤記か判別不能のため"
+        },
+        {
+          "pair": "M01:M04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人の種類が有限と株式会社で違い、別法人"
+        },
+        {
+          "pair": "M02:M03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "社名・住所一致、電話末尾違いは誤記の可能性"
+        },
+        {
+          "pair": "M02:M04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "連絡先同じだが直売所は別名か判断不能"
+        },
+        {
+          "pair": "M03:M04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "有限と株式会社で法人の種類が違い別法人"
+        },
+        {
+          "pair": "N01:N02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "社名は表記ゆれ、住所・電話番号も一致"
+        },
+        {
+          "pair": "N01:N03",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "連絡先同じだが社名が別の言葉で判断不能"
+        },
+        {
+          "pair": "N01:N04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "ネットワークスは別法人、グループ会社の可能性"
+        },
+        {
+          "pair": "N02:N03",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "連絡先同じだが社名が別の言葉で判断不能"
+        },
+        {
+          "pair": "N02:N04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "ネットワークスは別法人、グループ会社の可能性"
+        },
+        {
+          "pair": "N03:N04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "連絡先同じだが社名が別の言葉で判断不能"
+        },
+        {
+          "pair": "P01:P03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所同一、電話は先頭1桁違いの誤記とみなせる"
+        },
+        {
+          "pair": "P01:P04",
+          "truth": "判断できない",
+          "verdict": "別",
+          "reason": "会社名のアオバトとアカバトが明確に異なる"
+        },
+        {
+          "pair": "P03:P04",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "会社名が別の言葉で同一性を判断できない"
+        }
+      ]
+    },
+    {
+      "model": "GLM-5.3-Flash-NVFP4",
+      "run": 4,
+      "pairs": 73,
+      "correct": 56,
+      "falseMerge": 0,
+      "missed": 0,
+      "unsureOnSame": 5,
+      "unsureOnOther": 11,
+      "otherOnUnsure": 1,
+      "failed": 0,
+      "yen": 0.12192450000000002,
+      "seconds": 4.5119553329999995,
+      "slowestRequestSeconds": 2.3504812499999987,
+      "inputTokens": 9510,
+      "outputTokens": 2518,
+      "verdicts": [
+        {
+          "pair": "A01:A02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "表記ゆれのみで住所・電話一致"
+        },
+        {
+          "pair": "A01:A03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "表記ゆれのみ、部屋番号違いは同拠点"
+        },
+        {
+          "pair": "A01:A06",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "法人名が異なるが連絡先同一"
+        },
+        {
+          "pair": "A02:A03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "表記ゆれのみで同一拠点"
+        },
+        {
+          "pair": "A02:A06",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "法人名が異なるが連絡先同一"
+        },
+        {
+          "pair": "A03:A06",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "法人名が異なるが連絡先同一"
+        },
+        {
+          "pair": "A04:A05",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "表記ゆれのみで営業所同士一致"
+        },
+        {
+          "pair": "B01:B02",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "法人種別が有限と不明で異なる可能性"
+        },
+        {
+          "pair": "B01:B03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所空欄も電話一致で同一法人"
+        },
+        {
+          "pair": "B01:B05",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "住所も電話も全く別拠点"
+        },
+        {
+          "pair": "B02:B03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "電話番号一致、略称・表記ゆれのみ"
+        },
+        {
+          "pair": "B02:B05",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "住所の県が違い電話も別"
+        },
+        {
+          "pair": "B03:B05",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "電話違いだがaの住所空欄で移転か不明"
+        },
+        {
+          "pair": "C01:C02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所・電話一致、廣澤/広沢は誤記"
+        },
+        {
+          "pair": "C01:C03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所一致、電話空欄のみ"
+        },
+        {
+          "pair": "C01:C04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "HDは別法人、電話住所同一でも別"
+        },
+        {
+          "pair": "C02:C03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所一致、電話空欄のみ"
+        },
+        {
+          "pair": "C02:C04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "HDは別法人、電話住所同一でも別"
+        },
+        {
+          "pair": "C03:C04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "HDは別法人、同一所在地でも別"
+        },
+        {
+          "pair": "D01:D02",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "住所の棟が違い別棟の可能性"
+        },
+        {
+          "pair": "D01:D03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "会社名は英字表記の同一法人、住所と電話も一致"
+        },
+        {
+          "pair": "D01:D04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "合同会社と株式会社で法人種別が違い、住所も別"
+        },
+        {
+          "pair": "D02:D03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "(同)は同一法人の略、住所と電話が一致"
+        },
+        {
+          "pair": "D02:D04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "合同会社と株式会社で法人が違い、住所も別拠点"
+        },
+        {
+          "pair": "E01:E02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "計側は計測の誤字と思われ、住所と電話が一致"
+        },
+        {
+          "pair": "E01:E03",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "会社名と電話は一致するが住所だけが異なる"
+        },
+        {
+          "pair": "E01:E04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "計測と計測サービスの別語で、変更か別法人か不明"
+        },
+        {
+          "pair": "E02:E03",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "会社名は誤字の可能性あるが住所だけが異なる"
+        },
+        {
+          "pair": "E02:E04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "社名が別語で、変更か別法人か判断できない"
+        },
+        {
+          "pair": "E03:E04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "社名が別語で電話は同じ、移転か別法人か不明"
+        },
+        {
+          "pair": "F01:F02",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "会社名も電話番号も別のため別法人と判断"
+        },
+        {
+          "pair": "F01:F03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "会社名・電話番号が別のため別法人"
+        },
+        {
+          "pair": "F01:F04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "略称・表記ゆれで名前・住所・電話一致"
+        },
+        {
+          "pair": "F02:F03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "会社名・電話番号が別のため別法人"
+        },
+        {
+          "pair": "F02:F04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "会社名も電話番号も別のため別法人"
+        },
+        {
+          "pair": "F03:F04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "会社名・電話番号が別のため別法人"
+        },
+        {
+          "pair": "G01:G02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "旧社名表記で名前・住所・電話一致"
+        },
+        {
+          "pair": "G01:G03",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "連絡先同じだが社名が別の言葉のため判断不能"
+        },
+        {
+          "pair": "G01:G04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "略称で名前・住所・電話番号が一致"
+        },
+        {
+          "pair": "G02:G03",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "連絡先同じだが社名が別の言葉のため判断不能"
+        },
+        {
+          "pair": "G02:G04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "略称・表記ゆれで同一。住所・電話一致"
+        },
+        {
+          "pair": "G03:G04",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "電話住所一致だが社名が別語のため不明"
+        },
+        {
+          "pair": "H01:H02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "社名の省略表記。住所・電話一致"
+        },
+        {
+          "pair": "H01:H03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "同一法人の別拠点(第二倉庫)"
+        },
+        {
+          "pair": "H01:H04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所表記ゆれのみで同一拠点"
+        },
+        {
+          "pair": "H02:H03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "略称と別拠点名。拠点が異なる"
+        },
+        {
+          "pair": "H02:H04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "略称表記。住所・電話一致"
+        },
+        {
+          "pair": "H03:H04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "第二倉庫と本店は別拠点"
+        },
+        {
+          "pair": "J01:J02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "法人名の有無のみで同一施設"
+        },
+        {
+          "pair": "J01:J03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "幼稚園と保育園は別施設"
+        },
+        {
+          "pair": "J02:J03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "園名・電話番号が違い別施設と判断"
+        },
+        {
+          "pair": "K01:K02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "表記ゆれで住所・電話一致"
+        },
+        {
+          "pair": "K01:K03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "住所・電話が違い別拠点"
+        },
+        {
+          "pair": "K01:K04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "住所・電話違いで拠点が判断不能"
+        },
+        {
+          "pair": "K02:K03",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "住所・電話違いで拠点が判断不能"
+        },
+        {
+          "pair": "K02:K04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "住所・電話違いで拠点が判断不能"
+        },
+        {
+          "pair": "K03:K04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所・電話一致の表記ゆれ"
+        },
+        {
+          "pair": "L01:L02",
+          "truth": "判断できない",
+          "verdict": "別",
+          "reason": "社名・住所がともに別会社"
+        },
+        {
+          "pair": "M01:M02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "表記ゆれで住所・電話一致"
+        },
+        {
+          "pair": "M01:M03",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "電話番号のみ相違し移転等判断不能"
+        },
+        {
+          "pair": "M01:M04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "有限会社と株式会社で法人の種類が違う"
+        },
+        {
+          "pair": "M02:M03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "表記ゆれのみで同一法人・住所も一致"
+        },
+        {
+          "pair": "M02:M04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "同じ連絡先・住所だが社名が別の法人名"
+        },
+        {
+          "pair": "M03:M04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "有限会社と株式会社で法人の種類が違う"
+        },
+        {
+          "pair": "N01:N02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "表記ゆれのみで住所・電話番号が一致"
+        },
+        {
+          "pair": "N01:N03",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "同じ連絡先だが会社名が別の言葉"
+        },
+        {
+          "pair": "N01:N04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "別法人名・別電話番号(グループ会社の可能性)"
+        },
+        {
+          "pair": "N02:N03",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "同じ連絡先だが会社名が別の言葉"
+        },
+        {
+          "pair": "N02:N04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "別法人名・同一電話番号・同一住所"
+        },
+        {
+          "pair": "N03:N04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "別法人名・同一電話番号・同一住所"
+        },
+        {
+          "pair": "P01:P03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "社名は略称、住所同一、電話は先頭0欠けで同一"
+        },
+        {
+          "pair": "P01:P04",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "社名のアオ/アカが違い法人が異なる可能性"
+        },
+        {
+          "pair": "P03:P04",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "アオバトとアカバトは別語で別会社の可能性"
+        }
+      ]
+    },
+    {
+      "model": "GLM-5.3-Flash-NVFP4",
+      "run": 5,
+      "pairs": 73,
+      "correct": 60,
+      "falseMerge": 0,
+      "missed": 0,
+      "unsureOnSame": 3,
+      "unsureOnOther": 7,
+      "otherOnUnsure": 3,
+      "failed": 0,
+      "yen": 0.12218699999999999,
+      "seconds": 5.721336625,
+      "slowestRequestSeconds": 3.301585708999999,
+      "inputTokens": 9510,
+      "outputTokens": 2525,
+      "verdicts": [
+        {
+          "pair": "A01:A02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所・電話とも表記ゆれのみで同一拠点"
+        },
+        {
+          "pair": "A01:A03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "社名・電話一致、住所は同一地の階表記差"
+        },
+        {
+          "pair": "A01:A06",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人名が異なる別会社、電話住所同一"
+        },
+        {
+          "pair": "A02:A03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "社名・電話一致、住所は同一地の階差のみ"
+        },
+        {
+          "pair": "A02:A06",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人名が異なる別会社、電話住所同一"
+        },
+        {
+          "pair": "A03:A06",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人名が異なる別会社、電話住所同一"
+        },
+        {
+          "pair": "A04:A05",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "東京営業所の表記ゆれ、住所電話一致"
+        },
+        {
+          "pair": "B01:B02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "社名は同一法人の表記ゆれ、住所電話一致"
+        },
+        {
+          "pair": "B01:B03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所空欄だが社名・電話が一致"
+        },
+        {
+          "pair": "B01:B05",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "住所・電話とも別拠点、別場所"
+        },
+        {
+          "pair": "B02:B03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "電話番号が一致、略称差のみで同一拠点"
+        },
+        {
+          "pair": "B02:B05",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "電話番号・住所が共に異なる"
+        },
+        {
+          "pair": "B03:B05",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "電話番号・住所が共に異なる"
+        },
+        {
+          "pair": "C01:C02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "廣澤と広沢は誤字ゆれ、住所・電話一致"
+        },
+        {
+          "pair": "C01:C03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "社名ゆれのみ、住所一致で同一拠点"
+        },
+        {
+          "pair": "C01:C04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "ホールディングスは別法人"
+        },
+        {
+          "pair": "C02:C03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "表記ゆれのみ、住所一致で同一拠点"
+        },
+        {
+          "pair": "C02:C04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "ホールディングスは別法人"
+        },
+        {
+          "pair": "C03:C04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "社名が別の言葉で、別法人か変更か不明"
+        },
+        {
+          "pair": "D01:D02",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "電話一致だが住所にB棟の差異あり"
+        },
+        {
+          "pair": "D01:D03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所と電話番号が一致し社名は表記ゆれ"
+        },
+        {
+          "pair": "D01:D04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人種別と住所・電話が異なる"
+        },
+        {
+          "pair": "D02:D03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "略称・表記ゆれで住所電話一致"
+        },
+        {
+          "pair": "D02:D04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人種別・住所・電話が異なる"
+        },
+        {
+          "pair": "E01:E02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "計側は計測の誤記、住所電話一致"
+        },
+        {
+          "pair": "E01:E03",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "社名略称一致だが住所が別拠点か移転か不明"
+        },
+        {
+          "pair": "E01:E04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "サービス付きで別法人の可能性あり"
+        },
+        {
+          "pair": "E02:E03",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "社名類似だが住所違いで移転か不明"
+        },
+        {
+          "pair": "E02:E04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "社名が別言葉で同社か不明"
+        },
+        {
+          "pair": "E03:E04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "社名と住所が異なり同社か不明"
+        },
+        {
+          "pair": "F01:F02",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "社名・電話番号・階が違い別法人"
+        },
+        {
+          "pair": "F01:F03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "社名・電話番号が違い別法人"
+        },
+        {
+          "pair": "F01:F04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "表記ゆれで社名・電話・住所一致"
+        },
+        {
+          "pair": "F02:F03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "社名・電話番号が違い別法人"
+        },
+        {
+          "pair": "F02:F04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "社名・電話番号が違い別法人"
+        },
+        {
+          "pair": "F03:F04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "社名・電話番号が違い別法人"
+        },
+        {
+          "pair": "G01:G02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "旧社名表記で住所・電話一致"
+        },
+        {
+          "pair": "G01:G03",
+          "truth": "判断できない",
+          "verdict": "別",
+          "reason": "社名違いで別法人"
+        },
+        {
+          "pair": "G01:G04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "略称表記で社名・電話・住所一致"
+        },
+        {
+          "pair": "G02:G03",
+          "truth": "判断できない",
+          "verdict": "別",
+          "reason": "社名違いで別法人"
+        },
+        {
+          "pair": "G02:G04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "電話・住所同一、ユキワリ商店とユキワリは略称と判断"
+        },
+        {
+          "pair": "G03:G04",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "電話・住所同一でも社名が別の言葉で社名変更か別社名か不明"
+        },
+        {
+          "pair": "H01:H02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "電話・住所同一、見本カモシカ倉庫の略称と判断"
+        },
+        {
+          "pair": "H01:H03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "第二倉庫は別拠点(住所違い)"
+        },
+        {
+          "pair": "H01:H04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "電話・住所とも同一の表記ゆれ"
+        },
+        {
+          "pair": "H02:H03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人名も拠点住所も異なる"
+        },
+        {
+          "pair": "H02:H04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "電話・住所同一、カモシカ倉庫は略称と判断"
+        },
+        {
+          "pair": "H03:H04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "第二倉庫は別拠点(住所違い)"
+        },
+        {
+          "pair": "J01:J02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "電話・住所同一、幼稚園の略称と判断"
+        },
+        {
+          "pair": "J01:J03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "電話番号と施設名が異なる別施設"
+        },
+        {
+          "pair": "J02:J03",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "住所同一だが電話と名称が異なる"
+        },
+        {
+          "pair": "K01:K02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "表記ゆれで名前・住所・電話が一致"
+        },
+        {
+          "pair": "K01:K03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "同一法人名で住所・電話が別拠点"
+        },
+        {
+          "pair": "K01:K04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人同一、住所・電話とも別拠点"
+        },
+        {
+          "pair": "K02:K03",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "同一法人の別住所・別電話"
+        },
+        {
+          "pair": "K02:K04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "法人同一とみられ住所・電話が別拠点"
+        },
+        {
+          "pair": "K03:K04",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "名前・電話一致、住所は表記ゆれ"
+        },
+        {
+          "pair": "L01:L02",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "社名・住所が別で同電話のみ"
+        },
+        {
+          "pair": "M01:M02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "丁目表記ゆれのみで同一拠点"
+        },
+        {
+          "pair": "M01:M03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "電話末尾以外一致、住所同一"
+        },
+        {
+          "pair": "M01:M04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "有限と株式会社で法人格が違い、別法人と判断"
+        },
+        {
+          "pair": "M02:M03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "同じ有限会社の同一住所と判断"
+        },
+        {
+          "pair": "M02:M04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "直売所と製麺所は別法人か判断不能"
+        },
+        {
+          "pair": "M03:M04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "有限と株式会社で法人格が違い、別法人"
+        },
+        {
+          "pair": "N01:N02",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "会社名・住所・電話すべて一致"
+        },
+        {
+          "pair": "N01:N03",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "NAGISA見本SOFTは別表記か別社名か不明"
+        },
+        {
+          "pair": "N01:N04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "ソフトとネットワークスは別法人と判断"
+        },
+        {
+          "pair": "N02:N03",
+          "truth": "同じ",
+          "verdict": "判断できない",
+          "reason": "NAGISA見本SOFTは別表記か別社名か不明"
+        },
+        {
+          "pair": "N02:N04",
+          "truth": "別",
+          "verdict": "別",
+          "reason": "ソフトとネットワークスは別法人と判断"
+        },
+        {
+          "pair": "N03:N04",
+          "truth": "別",
+          "verdict": "判断できない",
+          "reason": "NAGISA見本SOFTは別表記か別社名か不明"
+        },
+        {
+          "pair": "P01:P03",
+          "truth": "同じ",
+          "verdict": "同じ",
+          "reason": "住所一致、電話・社名は表記ゆれで同一"
+        },
+        {
+          "pair": "P01:P04",
+          "truth": "判断できない",
+          "verdict": "判断できない",
+          "reason": "社名の「アオ」と「アカ」が違い、別法人の可能性"
+        },
+        {
+          "pair": "P03:P04",
+          "truth": "判断できない",
+          "verdict": "別",
+          "reason": "社名がアオバトとアカバトで明確に異なる"
+        }
+      ]
+    }
+  ]
+}

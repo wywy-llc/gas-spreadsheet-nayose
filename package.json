@@ -1,0 +1,6 @@
+{
+  "name": "gas-spreadsheet-nayose",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "bun test", "bench": "bun bench/run.js" }
+}
