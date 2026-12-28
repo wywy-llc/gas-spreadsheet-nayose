@@ -16,7 +16,18 @@ Google スプレッドシートの取引先を名寄せする Google Apps Script
 4. シートを開き直すと、メニューに「名寄せ」が出ます。1 から順に選びます。
 
 シートの名前・列の名前・モデルは、`Code.gs` の先頭の `CONFIG` で変えられます。
-試すだけなら、[sample/Sample.gs](sample/Sample.gs) の `createSampleSheet` で架空の取引先を作れます。
+
+## 見本で試す
+
+架空の取引先 12 行を、次のどちらかの方法で用意できます。
+
+- **コードで作る:** [sample/Sample.gs](sample/Sample.gs) の中身を Apps Script に貼り、`createSampleSheet` を実行します。「取引先」シートができます。
+- **CSV を取り込む:** [sample/nayose-sample.csv](sample/nayose-sample.csv) をダウンロードし、Google スプレッドシートの「ファイル」の「インポート」で取り込みます。
+  1. 「テキストを数値、日付、数式に変換する」のチェックを外します。外さないと、「001」や電話番号の先頭の 0 が消えます。
+  2. 「データをインポート」を押します。
+  3. シートの名前がファイル名になるので、「取引先」に直します。
+
+[sample/nayose-sample-video.csv](sample/nayose-sample-video.csv) は、列の名前だけを変えた同じ 12 行です。シートの名前を「顧客一覧」に直し、`CONFIG` の `sourceSheet` と `columns` を合わせて使います。
 
 ## 外に送るもの
 
@@ -30,7 +41,8 @@ Google スプレッドシートの取引先を名寄せする Google Apps Script
 |`Code.gs`|貼り付けて使うコード|
 |`appsscript.json`|権限を、開いているシートと外部への通信に絞る manifest (任意)|
 |`sample/Sample.gs`|架空の取引先を作る関数|
-|`test/`|`Code.gs` の test|
+|`sample/*.csv`|`Sample.gs` と同じ 12 行の CSV。`Sample.gs` を直したら、CSV も同じ内容に直す|
+|`test/`|`Code.gs` と見本の CSV の test|
 |`bench/`|モデルの誤り・費用・時間の計測。一覧と結果も置く|
 
 ```bash
